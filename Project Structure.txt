@@ -1,0 +1,14 @@
+customer-segmentation/
+│
+├── data/
+│   └── customers.csv        # Synthetic dataset (500 rows)
+│
+├── notebooks/
+│   └── segmentation.ipynb   # Jupyter Notebook with step-by-step workflow
+│
+├── src/
+│   └── segmentation.py      # Script version
+│
+├── README.md                # Documentation
+├── requirements.txt         # Dependencies
+└── .gitignore
